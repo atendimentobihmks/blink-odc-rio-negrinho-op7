@@ -9,7 +9,7 @@ Link na Bio de Alta Conversão, Mobile-First e Alta Performance desenvolvido par
 * **Endereço:** R. Henrique Schwarz, 46 • Centro, Rio Negrinho/SC
 * **WhatsApp:** (47) 3204-0124 (`554732040124`)
 * **Instagram:** https://www.instagram.com/odontocompanyrionegrinho/
-* **Facebook:** https://web.facebook.com/odontocompanyrionegrinho/
+* **Facebook:** https://www.facebook.com/odontocompanyrionegrinho/
 * **Horário:** Seg-Sex (08:30 - 18:30) | Sáb (08:30 - 12:30)
 
 ---
