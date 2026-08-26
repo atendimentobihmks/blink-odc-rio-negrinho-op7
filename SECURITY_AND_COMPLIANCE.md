@@ -1,8 +1,8 @@
 # Segurança, Privacidade e Conformidade LGPD
 
-## Unidade: OdontoCompany Itaquá
-* **Responsável Técnico:** Dra. Stefanni Trifico Garcia (CRO-SP 134552)
-* **Endereço:** Estrada dos Índios, 811A, Vila Itaquassu, Itaquaquecetuba/SP - CEP 08588-000
+## Unidade: OdontoCompany Rio Negrinho
+* **Responsável Técnico:** Dra. Andrieli Kobren (CRO-SC 15364)
+* **Endereço:** R. Henrique Schwarz, 46, Centro, Rio Negrinho/SC - CEP 89295-000
 * **Data de Implementação:** Agosto de 2026
 
 ---
